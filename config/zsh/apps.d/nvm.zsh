@@ -1,3 +1,5 @@
+export NVM_DIR="${NVM_DIR:-$HOME/.nvm}"
+
 # Lazy-load NVM only when the command is first used.
 NVM_SCRIPT="${NVM_SCRIPT:-$NVM_DIR/nvm.sh}"
 if [[ ! -r "$NVM_SCRIPT" ]]; then
