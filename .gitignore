@@ -1,0 +1,6 @@
+# Local and generated files
+.DS_Store
+*.local.zsh
+.zsh_history
+*.bak
+backup*/

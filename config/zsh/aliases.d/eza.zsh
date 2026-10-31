@@ -1,0 +1,6 @@
+alias ls="eza --icons --group-directories-first"
+alias ll="eza -lah --icons --git --group-directories-first --time-style=long-iso"
+alias la="eza -a --icons --group-directories-first"
+alias l="eza -1 --icons"
+alias lt="eza --tree --level=2 --icons"
+alias lta="eza --tree --all --level=2 --icons"
